@@ -1,0 +1,33 @@
+.btn-outline-success {
+  border-color: #1db954;
+  color: #1db954;
+}
+
+.btn-outline-success:hover {
+  background-color: #1db954;
+  color: #fff;
+}
+
+/* Navbar links */
+.nav-link {
+  color: #ccc !important;
+  transition: color .3s;
+}
+
+.nav-link:hover {
+  color: #1db954 !important;
+}
+
+/* Para headers destacados */
+.seccion_header h2 {
+  color: #1db954;
+}
+
+/* Animaciones sutiles */
+.centrado {
+  transition: background .3s;
+}
+
+.centrado:hover {
+  background: rgba(0,0,0,0.7);
+}
